@@ -1,0 +1,287 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  width: 380px;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 13px;
+  color: #1a1a1a;
+  background: #ffffff;
+}
+
+.popup-container {
+  display: flex;
+  flex-direction: column;
+  max-height: 500px;
+}
+
+/* Header */
+.popup-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border-bottom: 1px solid #e5e7eb;
+  background: #f9fafb;
+}
+
+.popup-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.cookie-count {
+  font-size: 12px;
+  color: #6b7280;
+  margin-left: auto;
+}
+
+.header-actions {
+  display: flex;
+  gap: 4px;
+}
+
+/* Buttons */
+.btn {
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  background: #ffffff;
+  color: #374151;
+  font-size: 12px;
+  cursor: pointer;
+  padding: 5px 10px;
+  transition: background 0.15s;
+}
+
+.btn:hover {
+  background: #f3f4f6;
+}
+
+.btn:active {
+  background: #e5e7eb;
+}
+
+.btn-icon {
+  padding: 4px 6px;
+  font-size: 14px;
+  line-height: 1;
+}
+
+.btn-primary {
+  background: #2563eb;
+  color: #ffffff;
+  border-color: #1d4ed8;
+}
+
+.btn-primary:hover {
+  background: #1d4ed8;
+}
+
+.btn-primary:active {
+  background: #1e40af;
+}
+
+.btn-secondary {
+  background: #f3f4f6;
+  border-color: #d1d5db;
+}
+
+.btn-secondary:hover {
+  background: #e5e7eb;
+}
+
+/* Search */
+.search-container {
+  padding: 8px 12px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.search-input {
+  width: 100%;
+  padding: 6px 8px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  font-size: 12px;
+  font-family: inherit;
+  outline: none;
+}
+
+.search-input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
+}
+
+/* Actions bar */
+.actions-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.export-group {
+  display: flex;
+  gap: 4px;
+  margin-left: auto;
+}
+
+.export-select {
+  padding: 5px 6px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  font-size: 12px;
+  font-family: inherit;
+  background: #ffffff;
+  cursor: pointer;
+}
+
+/* Cookie list */
+.cookie-list {
+  overflow-y: auto;
+  max-height: 350px;
+  flex: 1;
+}
+
+.cookie-row {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 8px 12px;
+  border-bottom: 1px solid #f3f4f6;
+  cursor: pointer;
+  transition: background 0.1s;
+}
+
+.cookie-row:hover {
+  background: #f9fafb;
+}
+
+.cookie-row:focus {
+  outline: 2px solid #2563eb;
+  outline-offset: -2px;
+  background: #f9fafb;
+}
+
+.cookie-name {
+  font-weight: 600;
+  color: #111827;
+  word-break: break-all;
+}
+
+.cookie-value {
+  font-family: "SF Mono", "Cascadia Code", "Fira Code", monospace;
+  font-size: 11px;
+  color: #4b5563;
+  word-break: break-all;
+}
+
+.cookie-value-full {
+  white-space: pre-wrap;
+}
+
+.show-full-toggle {
+  color: #2563eb;
+  cursor: pointer;
+  font-size: 11px;
+  background: none;
+  border: none;
+  padding: 0;
+  font-family: inherit;
+}
+
+.show-full-toggle:hover {
+  text-decoration: underline;
+}
+
+.cookie-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  font-size: 11px;
+  color: #9ca3af;
+}
+
+.cookie-meta span {
+  white-space: nowrap;
+}
+
+.cookie-flags {
+  display: flex;
+  gap: 3px;
+  margin-top: 2px;
+}
+
+.flag-badge {
+  font-size: 10px;
+  padding: 1px 4px;
+  border-radius: 3px;
+  font-weight: 500;
+}
+
+.flag-secure {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.flag-httponly {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.flag-samesite {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+/* Empty state */
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.empty-icon {
+  font-size: 40px;
+  margin-bottom: 8px;
+}
+
+.empty-message {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+/* Toast */
+.toast {
+  position: fixed;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #111827;
+  color: #ffffff;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 12px;
+  white-space: nowrap;
+  z-index: 100;
+  transition: opacity 0.2s;
+}
+
+.toast.hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Utility */
+.hidden {
+  display: none !important;
+}
